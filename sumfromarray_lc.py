@@ -1,14 +1,18 @@
-nums = [2,7,11,15]
-target = 9
+nums = [3,3]
+target = 6
+found = False
 
-for index, n in enumerate(nums):
-    if n >= target:
-        continue
-    for second in range(0,len(nums)):
-        if second == index:
+for i in range(0,len(nums)):
+    for j in range(0,len(nums)):
+        if i == j:
             continue
-        if n+nums[second] == target:
+        if nums[i]+nums[j]==target:
+            print([int(i),int(j)])
+            found = True
             break
-
-print(sorted([index,second]))
+    if found:
+        break
+    
         
+
+
